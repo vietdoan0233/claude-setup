@@ -2,7 +2,9 @@
 
 ## MCP servers
 - motion: `claude mcp add --scope user --transport http motion https://mcp.motion.dev`
-- aplus: `claude mcp add --scope user aplus -- npx -y @ink-waffle/aplus-mcp`
+- aplus: `claude mcp add --scope user aplus -- npx -y @ink-waffle/aplus-mcp` (author on GitHub: ink-waffle)
+- sisu: `claude mcp add --scope user sisu -- npx -y @ink-waffle/sisu-mcp` (https://github.com/ink-waffle/sisu-mcp)
+- moodle: clone https://github.com/ayaanjamil/mc-mcp, run `npm install && npm run build`, then `claude mcp add --scope user moodle -- node <path>/build/index.js` (author on GitHub: ayaanjamil)
 - rea (Windows): `claude mcp add --scope user rea -- cmd /d /c npx -y rea-agents@6.8.0 mcp`
 - Claude Docs, Gmail, Google Calendar, Google Drive, Microsoft 365: connect in claude.ai settings
 
