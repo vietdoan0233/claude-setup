@@ -16,9 +16,9 @@
 - design-taste-frontend
 - emil-design-eng
 - find-skills
-- idea-validator
+- humanizer (https://github.com/blader/humanizer, copy its SKILL.md)
 - impeccable
-- motion
+- llm-council
 - reverse-engineer-anything
 - search-first
 
